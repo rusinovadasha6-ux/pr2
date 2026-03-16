@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Моё приложение</string>
+
+    <!-- Основные строки -->
+    <string name="registration_title">Регистрация</string>
+    <string name="hint_full_name">Имя и фамилия</string>
+    <string name="hint_date">Дата (ДД.ММ.ГГГГ)</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_register">Зарегистрироваться</string>
+
+    <string name="saved_data_title">Сохранённые данные:</string>
+    <string name="new_data_title">Дополнительная информация:</string>
+    <string name="hint_project_name">Название проекта</string>
+    <string name="hint_comment">Комментарий</string>
+    <string name="btn_continue">Продолжить</string>
+
+    <string name="btn_back">Назад</string>
+</resources>

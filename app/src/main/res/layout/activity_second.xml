@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <!-- Заголовок "Сохраненные данные" -->
+    <TextView
+        android:id="@+id/tv_saved_data_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Сохраненные данные:"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        android:textColor="#212121"/>
+
+    <!-- Поле для отображения ФИО -->
+    <TextView
+        android:id="@+id/tv_full_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_saved_data_title"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"
+        android:textColor="#757575"
+        android:text="ФИО: "/>
+
+    <!-- Поле для отображения Даты -->
+    <TextView
+        android:id="@+id/tv_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_full_name"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"
+        android:textColor="#757575"
+        android:text="Дата: "/>
+
+    <!-- Поле для отображения Пароля -->
+    <TextView
+        android:id="@+id/tv_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_date"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp"
+        android:textColor="#757575"
+        android:text="Пароль: "/>
+
+    <!-- Заголовок "Дополнительная информация" -->
+    <TextView
+        android:id="@+id/tv_new_data_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_password"
+        android:text="Дополнительная информация:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:textColor="#212121"/>
+
+    <!-- Поле для ввода названия проекта -->
+    <EditText
+        android:id="@+id/et_project_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_new_data_title"
+        android:hint="Название проекта"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:drawable/editbox_background"
+        android:backgroundTint="#6200EE"/>
+
+    <!-- Поле для ввода комментария -->
+    <EditText
+        android:id="@+id/et_comment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_project_name"
+        android:hint="Комментарий"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"
+        android:minLines="3"
+        android:gravity="top"
+        android:background="@android:drawable/editbox_background"
+        android:backgroundTint="#6200EE"/>
+
+    <!-- Кнопка "Продолжить" -->
+    <Button
+        android:id="@+id/btn_continue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_comment"
+        android:text="Продолжить"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:backgroundTint="#6200EE"/>
+
+</RelativeLayout>
